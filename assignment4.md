@@ -16,9 +16,13 @@ Median=中央値
 Mode=最頻値
   The mode is the value that appears most frequently in a set of numbers or data. Mode is appropriate when we want to know the most common value, because it allow us to find trends. For example, it is useful in sales business because by finding the most popular size and colours, it become easier to decide which products to stock.
 Midpoint=中点
-  A midpoint is the point that lies exactly halfway between the endpoints of a line segment, dividing it into two equal parts. Midpoint is appropriate when we want to know the middle value between highest and lowest values, because it can ignor all other values but only two values. For example, when we meet friend, we can find midpoint between homes so that we can walk the same distance.
+  A midpoint is the value halfway between the highest and lowest value in a dataset, which calculated by adding maximum value and minimum value and dividing it by two. Midpoint is appropriate when we want to know the center of the data range quickly because it only need two values. For example, when we meet friend, we can find midpoint between homes so that we can walk the same distance. However, it can be affected by extreme values.
 
 3. Write a paragraph here that discusses your answer. which mean, median, mode and midpoint is a better measure of central tendency (finding an *average*)
 
-  I think that four measurements of central tendency have each appropriate use depending on the type of data and situation. The mean is the best when the data is relatively balanced and does not include extreme values. The median is more appropriate when the dataset is uneven and include extremely high or low values because it is not affected by outliers. The mode is useful when values appear repeately and we want to know the common one because it help us understand the frequency and trend in a dataset. The midpoint is appropriate when we only need to find the exact middle value between the highest and lowest values because it use only two values.
-  Therefore, I think that each measurement is designed for different kind of dataset so these four measurements can be used depending on the dataset.
+  I think that four measurements of central tendency have each appropriate use depending on the type of data and situation. 
+  The mean is calculated by adding all the values and dividing the total by the number of values. So it include every values but it can be affected by extreme values significantly.
+  The median is calculated by sorting the values in order and find the middle value. Compared with mean, it is not affected by extremely high or low values so it is useful for dataset that contain outliers.
+  The mode is the value that appear most frequently in a dataset. It is useful for finding the most common value. But dataset can have more than one mode or no mode.
+  The midpoint is calculated by adding the highest and lowest values and dividing it by two. It is strongly affected by extreme values because it only use two values.
+  Therefore, each measurement has advantage and disadvantage, I think that not only one measurement is always the best because the most appropriate way depend on what we want to find from the data.
